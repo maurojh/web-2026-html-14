@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compras</title>
+    <script>
+        let itens = ['Arroz', 'Feijão', 'Macarrão', 'Ovo'];
+
+        window.onload = inicio;
+
+        function inicio() {
+            let lst = document.getElementById('lista');
+
+            for (let produto of itens) {
+                lst.innerHTML += `<li>${produto}</li>`;
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <ul id="lista"></ul>
+</body>
+
+</html>
